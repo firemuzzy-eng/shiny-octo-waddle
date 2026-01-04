@@ -1,0 +1,102 @@
+body {
+  background-image: url('../Images/Lante.jpeg');
+  background-size: cover;
+}
+
+.navbar {
+  background: #333;
+  padding: 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: rosybrown;
+  text-decoration: orange;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+}
+
+h1 {
+  color: rosybrown; /* cadetblue */
+}
+h2{
+  color: rosybrown; /* cadetblue */
+}
+h4 {
+  color: rosybrown; 
+}
+p {
+  color: rosybrown
+}
+
+.red-text {
+  color: red;
+}
+
+#specific-para {
+  color: green;
+}
+
+
+.about .about-content {
+  margin: 150px auto 0 auto !important;
+  width: 500px !important;
+}
+.about .about-content p{
+  text-align: justify;
+}
+
+.services .services-content{
+  margin: 80px auto 0 auto
+  text-align: center;
+}
+.card-container ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.contact-content h1 {
+  font-family: 'Times New Roman', serif;
+}
+
+.address-holder p {
+  font-family: 'Courier New', monospace;
+}
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.address-holder {
+  text-align: center;
+}
+.navbar ul {
+  display: flex;
+  justify-content: center;
+}
+
+.navbar li {
+  list-style: none;
+  margin: 0 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+
